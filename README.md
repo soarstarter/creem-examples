@@ -14,13 +14,13 @@ Each example is independently runnable: the same three-tier pricing UI, the same
 
 ## Preview
 
-**1. Pricing page** — three plans (Monthly / Yearly / Lifetime) styled with Creem's brand color.
+**1. Pricing page** — three plans (Monthly / Yearly / Lifetime).
 
 ![Pricing page with three plans](./images/checkout.png)
 
-**2. Creem-hosted checkout** — after clicking *Start Checkout*, the user is redirected to Creem's secure payment page.
+**2. Creem-hosted checkout** — after clicking start checkout, the user is redirected to Creem's secure payment page.
 
-![Creem-hosted checkout success](./public/paying.png)
+![Creem-hosted checkout success](./images/paying.png)
 
 **3. Success page** — Creem redirects back to your app with the order ID in the URL.
 
