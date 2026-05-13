@@ -34,7 +34,7 @@ A minimal Creem payment integration example for Nuxt 4.
 5. Open [http://localhost:3000](http://localhost:3000) and click **Start Checkout** on any plan.
 6. In the Creem dashboard, configure your webhook endpoint to point at:
    ```
-   <your-public-url>/webhooks/creem
+   <your-public-url>/api/webhooks/creem
    ```
    For local development, use a tunneling service (e.g. ngrok) and set `APP_URL` accordingly.
 
@@ -56,7 +56,7 @@ server routes through `useRuntimeConfig()`.
 ## Webhook Endpoint
 
 ```
-POST /webhooks/creem
+POST /api/webhooks/creem
 ```
 
 The handler:
@@ -74,17 +74,14 @@ nuxt-creem/
 │  ├─ success.vue            # Payment success page
 │  └─ cancel.vue             # Payment canceled page
 ├─ server/
-│  ├─ api/creem/checkout.post.ts
-│  ├─ routes/webhooks/creem.post.ts
+│  ├─ api/
+│  │  ├─ creem/checkout.post.ts
+│  │  └─ webhooks/creem.post.ts
 │  └─ utils/creem.ts         # Creem SDK wrapper + signature verification
 ├─ assets/css/tailwind.css   # Tailwind v4 entry + brand theme
 ├─ nuxt.config.ts
 └─ .env.example
 ```
-
-> Note: `server/routes/webhooks/creem.post.ts` is mounted at the bare path
-> `/webhooks/creem` (not `/api/webhooks/creem`). This is the standard Nitro
-> convention for files under `server/routes/`.
 
 ## Disclaimer
 

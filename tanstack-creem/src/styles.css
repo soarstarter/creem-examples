@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: rgb(255 190 152);
+  --color-brand-hover: rgb(240 165 120);
+}
+
+body {
+  background-color: rgb(250 250 250);
+  color: rgb(23 23 23);
+}

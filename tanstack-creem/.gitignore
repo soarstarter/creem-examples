@@ -1,0 +1,23 @@
+# Dependencies
+node_modules
+
+# Build outputs
+.output
+.nitro
+.tanstack
+dist
+build
+
+# TanStack Router generated file
+src/routeTree.gen.ts
+
+# Env
+.env
+.env.*
+!.env.example
+
+# Misc
+.DS_Store
+*.log
+.vscode
+.idea
